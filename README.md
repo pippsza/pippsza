@@ -9,7 +9,7 @@
 🌍 Ukraine <br>
 💻 Full-stack Developer — Next.js, Payload CMS, MongoDB <br>
 
-<a href="https://linkedin.com/in/bohdan-astakhov-36a95a349" target="_blank">
+<a href="https://linkedin.com/in/astakhov-bohdan" target="_blank">
   <img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
 </a>
 <a href="https://github.com/pippsza" target="_blank">
